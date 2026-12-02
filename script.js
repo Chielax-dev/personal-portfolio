@@ -23,9 +23,14 @@ const set=(el,v,html=false)=>{if(!el)return;html?el.innerHTML=v:el.textContent=v
 let githubRepos=[];
 let projectsLoading=true;
 let projectsError='';
-const GITHUB_OWNER='zishengliu';
+const GITHUB_OWNER='Chielax-dev';
+const PAGES_HOST=GITHUB_OWNER.toLowerCase()+'.github.io';
 function textOrFallback(repo,lang){
   const known={
+'fengyue':{
+zh:['一竿风月','可以真钓鱼的林间池塘动态桌面壁纸：鼠标划过水波荡漾，点击水面划船，浮漂下沉时提竿；池里还有螃蟹、青蛙、蜻蜓等小生灵。支持 Windows / macOS / Linux，也能导入 Wallpaper Engine 与 Lively。'],
+en:['Fengyue · Pond Wallpaper','An interactive animated desktop wallpaper of a forest pond where you can actually fish: ripples follow the mouse, click to row the boat and strike when the float dips, with crabs, frogs and dragonflies around. Runs on Windows, macOS and Linux, and in Wallpaper Engine or Lively.']
+},
     'ai-law-radar':{
       zh:['AI 法规雷达','持续追踪生成式人工智能、算法治理、AI 司法与监管政策，按主题筛选并生成法律监控简报。'],
       en:['AI Law Radar','Tracks generative AI, algorithm governance, AI-related judicial rules and regulatory policy, then organizes updates into a searchable legal monitoring brief.']
@@ -45,7 +50,7 @@ function textOrFallback(repo,lang){
   };
   const pair=known[repo.name]&&known[repo.name][lang==='en'?'en':'zh'];
   const title=(pair&&pair[0])||repo.name.replace(/[-_]/g,' ').replace(/\b\w/g,function(c){return c.toUpperCase()});
-  const description=repo.description||(pair&&pair[1])||(lang==='en'?'GitHub repository. Open the project page for source code, documentation and recent changes.':'GitHub 项目仓库。可打开仓库查看源代码、说明文档和最近更新。');
+  const description=(pair&&pair[1])||repo.description||(lang==='en'?'GitHub repository. Open the project page for source code, documentation and recent changes.':'GitHub 项目仓库。可打开仓库查看源代码、说明文档和最近更新。');
   return {title,description};
 }
 function renderGitHubProjects(lang){
@@ -72,7 +77,7 @@ function renderGitHubProjects(lang){
       description:'持续追踪生成式人工智能、算法治理、AI 司法与监管政策，并生成法律监控简报。',
       language:'Python',stargazers_count:0,forks_count:0,
       html_url:'https://github.com/'+GITHUB_OWNER+'/ai-law-radar',
-      homepage:'https://'+GITHUB_OWNER+'.github.io/ai-law-radar/',
+      homepage:'https://'+PAGES_HOST+'/ai-law-radar/',
       default_branch:'main',updated_at:''
     });
   }
@@ -88,9 +93,9 @@ function renderGitHubProjects(lang){
       const meta=textOrFallback(repo,lang);
       const card=document.createElement('article');card.className='project-card reveal show';
       const icon=document.createElement('div');icon.className='project-icon';
-      icon.textContent=repo.name==='ai-law-radar'?'⚖':repo.name==='mail-briefing-assistant'?'✉':repo.name==='personal-portfolio'?'↗':'⌘';
+      icon.textContent=repo.name==='ai-law-radar'?'⚖':repo.name==='fengyue'?'≋':repo.name==='mail-briefing-assistant'?'✉':repo.name==='personal-portfolio'?'↗':'⌘';
       const tag=document.createElement('span');tag.className='project-tag';
-      tag.textContent=repo.name==='ai-law-radar'?'AI × LAW':([repo.language||'GitHub Project', ...(repo.topics||[]).slice(0,2)].join(' · '));
+      tag.textContent=repo.name==='ai-law-radar'?'AI × LAW':repo.name==='fengyue'?'DESKTOP × WALLPAPER':([repo.language||'GitHub Project', ...(repo.topics||[]).slice(0,2)].join(' · '));
       const title=document.createElement('h3');title.textContent=meta.title;
       const desc=document.createElement('p');desc.textContent=meta.description;
       const metaLine=document.createElement('div');metaLine.className='project-meta';
@@ -106,7 +111,8 @@ function renderGitHubProjects(lang){
         const a=document.createElement('a');a.textContent=label;a.href=url;a.target='_blank';a.rel='noopener noreferrer';links.appendChild(a);
       }
       let home=repo.homepage&&/^https:\/\//i.test(repo.homepage)?repo.homepage:'';
-      if(repo.name==='ai-law-radar')home='https://'+GITHUB_OWNER+'.github.io/ai-law-radar/';
+      if(repo.name==='ai-law-radar')home='https://'+PAGES_HOST+'/ai-law-radar/';
+if(repo.name==='fengyue')home='https://'+PAGES_HOST+'/fengyue/';
       addLink(home?(lang==='en'?'Open project ↗':'打开项目 ↗'):(lang==='en'?'View repository ↗':'查看仓库 ↗'),home||repo.html_url);
       addLink(lang==='en'?'Source code ↗':'源代码 ↗',repo.html_url);
       addLink(lang==='en'?'README ↗':'项目说明 ↗',repo.html_url+'/blob/'+(repo.default_branch||'main')+'/README.md');
