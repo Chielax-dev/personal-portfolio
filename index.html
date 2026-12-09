@@ -1,28 +1,371 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-lang="zh">
 <head>
-<meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="刘子声个人主页｜产品、数据、AI策略与法律研究" /><meta name="theme-color" content="#0b0d12" />
-<title>刘子声 · Product × Data × AI × Law</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css" />
-<style>
-.nav-actions{display:flex;align-items:center;gap:8px}.company-line{display:flex;align-items:center;gap:14px}.company-logo{width:48px;height:48px;object-fit:contain;border-radius:12px;background:#fff;padding:7px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(0,0,0,.18)}.kuaishou-logo{padding:9px}.meituan-logo{padding:0}.edu-item{display:flex;align-items:center;gap:18px}.edu-item img{width:58px;height:58px;object-fit:contain;flex:none;border-radius:50%;background:#fff;padding:7px;border:1px solid var(--line)}.edu-item h3{margin:0 0 4px}.edu-item p{margin:0}.edu-divider{height:1px;background:var(--line);margin:25px 0}.theme-light .company-logo,.theme-light .edu-item img{background:#fff}.theme-light .company-logo{box-shadow:0 8px 24px rgba(17,24,39,.10)}
-.radar-nav-link{color:var(--accent)!important;font-weight:700}.hero-actions{flex-wrap:wrap}.radar-link{border-color:rgba(182,255,74,.35)!important}.radar-link:hover{border-color:var(--accent)!important;color:var(--accent)}.site-controls{display:flex;align-items:center;gap:7px;margin-left:2px;z-index:20}.site-control{appearance:none;border:1px solid var(--line);background:var(--panel,#141820);color:var(--text);height:36px;min-width:40px;padding:0 11px;border-radius:999px;cursor:pointer;font:700 12px Inter,'Noto Sans SC',sans-serif;line-height:34px;text-align:center;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.12);transition:.2s}.site-control:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}.theme-light .site-control{background:#fff}.theme-light .company-logo,.theme-light .edu-item img{background:#fff}
-@media(max-width:860px){.nav-links{display:none}.site-controls{margin-left:auto}.site-control{height:34px;min-width:38px;padding:0 9px}}@media(max-width:520px){.nav-cta{display:none}.site-control{height:33px;min-width:36px;padding:0 8px}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刘子声 | 法律、产品与数据</title>
+  <meta name="description" content="刘子声，清华大学法学院法律硕士在读，北京大学信息管理与信息系统本科。做过快手策略产品、美团数据产品，以第一作者发表两篇信息行为研究论文。">
+  <meta name="author" content="刘子声 Zisheng Liu">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="刘子声 Zisheng Liu">
+  <meta property="og:description" content="清华大学法学院法律硕士在读，北京大学信息管理与信息系统本科。在法律、产品与数据的交界处做事。">
+  <meta property="og:image" content="https://chielax-dev.github.io/personal-portfolio/assets/projects/fengyue.webp">
+  <meta name="theme-color" content="#f7f7f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161a22" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/zs-serif-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/zs-kai.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    /* 在页面绘制前确定语言和深浅色，避免闪烁 */
+    (function () {
+      var d = document.documentElement, lang, theme;
+      try { lang = localStorage.getItem('portfolio-lang'); theme = localStorage.getItem('portfolio-theme'); } catch (e) {}
+      if (lang !== 'zh' && lang !== 'en') lang = /^zh/i.test(navigator.language || 'zh') ? 'zh' : 'en';
+      d.setAttribute('data-lang', lang);
+      d.lang = lang === 'en' ? 'en' : 'zh-CN';
+      if (theme === 'light' || theme === 'dark') d.setAttribute('data-theme', theme);
+      d.className += ' js';
+      if (lang === 'en') document.title = 'Zisheng Liu | Law, product and data';
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="bg-grid"></div>
-<header class="nav-wrap"><nav class="nav container"><a class="brand" href="#home">ZISHENG<span>LIU</span></a><div class="nav-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><div class="nav-actions"><div class="site-controls" aria-label="Site controls"><button class="site-control lang-control" id="langToggle" type="button" aria-label="Switch language" title="Switch language">EN</button><button class="site-control" id="themeToggle" type="button" aria-label="Toggle color theme" title="Light mode">☼</button></div><a class="nav-cta" href="https://github.com/Chielax-dev" target="_blank" rel="noreferrer">GitHub ↗</a></div></nav></header>
-<main>
-<section id="home" class="hero container"><div class="hero-copy reveal"><div class="eyebrow"><span class="dot"></span> PRODUCT × DATA × AI × LAW</div><h1>刘子声</h1><p class="hero-title">产品经理 · 策略产品 · 数据分析 · AI 产品</p><p class="hero-desc">清华大学法学院法律硕士，北京大学信息管理与信息系统本科毕业。具备数学、统计学与数据分析基础，熟悉需求分析、策略设计、指标体系搭建与原型设计，关注 AI 产品、数据驱动决策与信息技术的实际应用。</p><div class="hero-actions"><a class="btn primary" href="#experience">查看经历 <span>↓</span></a><a class="btn ghost" href="#research">查看研究</a></div><div class="quick-stats"><div><strong>2</strong><span>科研论文</span></div><div><strong>2</strong><span>互联网实习</span></div><div><strong>2026</strong><span>北大毕业</span></div></div></div><div class="hero-card reveal delay-1"><div class="orb"></div><div class="profile-card"><div class="card-top"><span>PROFILE</span><span>01</span></div><div class="avatar">刘</div><h3>Product-minded<br>AI Strategist</h3><p>把业务问题转化为可落地的产品与策略方案，并用数据验证效果。</p><div class="card-tags"><span>PM</span><span>AI</span><span>Data</span><span>Law</span></div></div></div></section>
-<section id="about" class="section container"><div class="section-head reveal"><span>01 / ABOUT</span><h2>连接产品、数据与法律，<br><em>理解复杂业务问题。</em></h2></div><div class="about-grid"><div class="about-text reveal"><p>本科毕业于北京大学信息管理与信息系统专业，具备扎实的数学、统计学与数据分析基础，熟悉 Python、SQL 等工具。</p><p>曾在快手、美团参与策略产品与数据产品工作，拥有从业务问题识别、方案设计、产品落地到效果评估的实践经验；2026 年起进入清华大学法学院攻读法律硕士，进一步拓展产品、技术与法律交叉领域的能力。</p></div><div class="edu-card reveal delay-1"><span class="label">EDUCATION</span><div class="edu-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Tsinghua%20University%20Logo.svg" alt="Tsinghua University logo"><div><h3 data-zh="清华大学" data-en="Tsinghua University">清华大学</h3><p data-zh="法学院 · 法律硕士" data-en="School of Law · LL.M.">法学院 · 法律硕士</p><small>2026.09 — 2028.07</small></div></div><div class="edu-divider"></div><div class="edu-item"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Peking%20University%20seal.svg" alt="Peking University seal"><div><h3 data-zh="北京大学" data-en="Peking University">北京大学</h3><p data-zh="信息管理与信息系统 · 管理学学位" data-en="Information Management & Information Systems · B.M.">信息管理与信息系统 · 管理学学位</p><small>2022.09 — 2026.07</small></div></div></div></div></section>
-<section id="experience" class="section container"><div class="section-head reveal"><span>02 / EXPERIENCE</span><h2>从业务痛点出发，<br><em>用策略与产品解决问题。</em></h2></div><div class="timeline"><article class="job-card reveal"><div class="job-meta"><span>2026.04 — 2026.08</span><span>01</span></div><div class="job-main"><div><div class="company-line"><img class="company-logo kuaishou-logo" src="https://cdn.simpleicons.org/kuaishou/FF4906" alt="Kuaishou logo"><div><p class="company" data-zh="快手" data-en="Kuaishou">快手</p><h3 data-zh="策略产品实习生" data-en="Strategy Product Intern">策略产品实习生</h3></div></div></div><div class="job-tags"><span>策略产品</span><span>AI 多模态</span><span>广告策略</span><span>数据分析</span></div></div><p class="job-desc">面对机审误伤率 40%、人审审核时效低的结构性痛点，以及基建创意分配随机、账户类目相关性缺失的问题，主导 AI 审核方案从 0 到 1 上线并搭建质量分评测体系；参与基于类目相关性的智能基建召回方案设计，通过账户高消耗类目加权分配创意并新增广告组汰换策略。最终审核通过率从 75.33% 提升至 89.68%；同时提升广点通已卸载设备量，CTR 与 CVR 均实现正向提升。</p></article><article class="job-card reveal delay-1"><div class="job-meta"><span>2025.06 — 2025.09</span><span>02</span></div><div class="job-main"><div><div class="company-line"><img class="company-logo meituan-logo" src="https://p0.meituan.net/smartvenus/519f64f1d51d8470ecad1f9b5fce83591696.png" alt="Meituan logo"><div><p class="company" data-zh="美团" data-en="Meituan">美团</p><h3 data-zh="数据产品经理实习生" data-en="Data Product Manager Intern">数据产品经理实习生</h3></div></div></div><div class="job-tags"><span>产品优化</span><span>BI 工具</span><span>数据分析</span><span>用户调研</span></div></div><p class="job-desc">HRData 小助手是面向 HR 的内部 BI 工具，原有三个分发入口采用 Text-to-SQL 查询方式，效率有限且准确率有待提升。负责产品优化，将入口重构为离职分析、团队绩效、校招进展等常见业务场景，优化交互界面并新增数据自动解释功能，同时搭建指标看板，显著提升查询效率与用户留存，降低 HR 使用门槛，增强决策支持能力。</p></article></div></section>
-<section id="research" class="section container"><div class="section-head reveal"><span>03 / RESEARCH</span><h2>以用户与信息问题为切入点，<br><em>探索搜索、交互与协作。</em></h2></div><div class="research-grid"><article class="paper-card featured reveal"><div class="paper-no">01</div><div class="paper-year">2025 · 情报理论与实践</div><h3>对话式搜索中提示框架对用户搜索行为的影响研究</h3><p>刘子声、全力、王雨格等。研究不同提示框架对用户在对话式搜索中的搜索行为影响。</p><div class="paper-foot"><span>第一作者</span><a href="https://doi.org/10.16353/j.cnki.1000-7490.2025.11.005" target="_blank" rel="noopener noreferrer">查看 DOI ↗</a></div></article><article class="paper-card reveal delay-1"><div class="paper-no">02</div><div class="paper-year">2025 · CSCW Companion '25 · ACM</div><h3>“I feel recognized and developed a sense of belonging”: Sustaining Volunteer Participation in Ancient Text Collation</h3><p>Zisheng Liu, Wenqi Li, Haolei Liu, and Pengyi Zhang. 研究古籍整理志愿者的持续参与及其社会心理体验。</p><div class="paper-foot"><span>第一作者</span><a href="https://doi.org/10.1145/3715070.3749254" target="_blank" rel="noopener noreferrer">查看 DOI ↗</a></div></article></div></section>
-<section id="projects" class="section container"><div class="section-head reveal"><span>04 / PROJECTS</span><h2 id="projects-heading">把日常问题变成<br><em>可以使用的工具。</em></h2></div><p class="projects-status" id="projects-status" aria-live="polite">正在从 GitHub 读取公开仓库…</p><div class="projects-grid" id="github-projects-grid" aria-live="polite"><article class="project-card"><div class="project-icon">⌁</div><span class="project-tag">GITHUB REPOSITORIES</span><h3>正在读取项目…</h3><p>正在载入 GitHub 公开仓库列表。</p></article></div><p class="projects-footnote" id="projects-footnote">项目列表由 GitHub 公开仓库自动生成。</p></section>
-<section id="skills" class="section container"><div class="section-head reveal"><span>05 / SKILLS</span><h2>贯通产品、策略、数据与技术的工具箱。</h2></div><div class="skills-grid"><div class="skill-block reveal"><span class="skill-index">01</span><h3>Programming</h3><div class="skill-list"><span>Python</span><span>C</span></div></div><div class="skill-block reveal delay-1"><span class="skill-index">02</span><h3>Product</h3><div class="skill-list"><span>Figma</span><span>Sketch</span><span>Axure</span><span>墨刀</span></div></div><div class="skill-block reveal"><span class="skill-index">03</span><h3>Data</h3><div class="skill-list"><span>SQL</span><span>Stata</span><span>Pandas</span><span>Mathematica</span></div></div><div class="skill-block reveal delay-1"><span class="skill-index">04</span><h3>Language</h3><div class="skill-list"><span>英语读写 · 优良</span><span>英语听说 · 日常交流</span></div></div></div><div class="awards reveal"><div class="award-label">HONORS</div><div class="award-list"><span>北京市优秀毕业生 · 2026</span><span>北京大学优秀毕业生 · 2026</span><span>国家奖学金 · 2025</span><span>北京大学三好学生标兵 · 2025</span><span>北京大学优秀学生党支部书记 · 2025</span><span>北京大学三等奖学金 · 2023 / 2024</span><span>优秀科研奖 · 2024</span></div></div></section>
-<section id="contact" class="contact container reveal"><div><span class="contact-kicker">LET'S CONNECT</span><h2>一起把复杂问题<br><em>做得更简单。</em></h2></div><div class="contact-right"><a href="mailto:liuzisheng3197@stu.pku.edu.cn">liuzisheng3197@stu.pku.edu.cn</a><a href="https://github.com/Chielax-dev" target="_blank" rel="noreferrer">github.com/Chielax-dev ↗</a><p>北京 · 中国</p></div></section>
-</main><footer class="footer container"><span>© 2026 Zisheng Liu</span><span>PRODUCT × DATA × AI × LAW</span></footer><script src="script.js"></script>
-<script>(function(){function syncBrandLanguage(){const lang=localStorage.getItem('portfolio-lang')||'zh';document.querySelectorAll('[data-zh][data-en]').forEach(el=>el.textContent=lang==='zh'?el.dataset.zh:el.dataset.en)}syncBrandLanguage()})();</script>
-</body></html>
+  <a class="skip-link" href="#main"><span lang="zh-CN">跳到正文</span><span lang="en">Skip to content</span></a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#top"><span lang="zh-CN">刘子声</span><span lang="en">Zisheng Liu</span></a>
+      <nav class="topnav" aria-label="页面导航 / Sections">
+        <a href="#experience"><span lang="zh-CN">经历</span><span lang="en">Experience</span></a>
+        <a href="#research"><span lang="zh-CN">研究</span><span lang="en">Research</span></a>
+        <a href="#projects"><span lang="zh-CN">项目</span><span lang="en">Projects</span></a>
+        <a href="#contact"><span lang="zh-CN">联系</span><span lang="en">Contact</span></a>
+      </nav>
+      <div class="toggles">
+        <button class="toggle" id="lang-toggle" type="button" aria-label="Switch to English / 切换到中文">
+          <span lang="zh-CN">EN</span><span lang="en">中文</span>
+        </button>
+        <button class="toggle toggle-theme" id="theme-toggle" type="button" aria-label="切换深浅色 / Toggle dark mode">
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 首屏：三句话的自我介绍，右侧为红笔批注 ===== -->
+    <section class="intro page" id="top" aria-labelledby="name">
+      <div class="intro-head">
+        <h1 id="name"><span lang="zh-CN">刘子声</span><span lang="en">Zisheng Liu</span></h1>
+        <p class="tagline"><span lang="zh-CN">在法律、产品与数据的交界处做事。</span><span lang="en">I work where law, product and data meet.</span></p>
+        <p class="note note-name" style="--d:.15s"><span lang="zh-CN">Liú Zǐshēng</span><span lang="en">刘子声</span></p>
+      </div>
+
+      <div class="row">
+        <p lang="zh-CN">现在清华大学法学院读<span class="ink" style="--d:.4s">法律硕士</span>。本科在北京大学学信息管理与信息系统，打下了数学、统计和数据分析的底子。</p>
+        <p lang="en">I’m a <span class="ink" style="--d:.4s">Juris Master student</span> at Tsinghua University School of Law. Before that I studied Information Management and Information Systems at Peking University, which gave me a grounding in mathematics, statistics and data analysis.</p>
+        <aside class="note" style="--d:.9s">
+          <span lang="zh-CN">2026 年 9 月入学<br>本科获国家奖学金</span>
+          <span lang="en">Started in September 2026<br>National Scholarship at PKU</span>
+        </aside>
+      </div>
+
+      <div class="row">
+        <p lang="zh-CN">在快手做策略产品实习时，主导 AI 审核方案从零到上线，<span class="ink" style="--d:1.1s">审核通过率从 75% 提到了 90%</span>；在美团，把一个内部 BI 工具从“写查询”改成了“按业务场景看数据”。</p>
+        <p lang="en">As a strategy product intern at Kuaishou, I took an AI review system from zero to launch and <span class="ink" style="--d:1.1s">lifted the approval rate from 75% to 90%</span>. At Meituan, I rebuilt an internal BI tool around the questions HR teams actually ask.</p>
+        <aside class="note" style="--d:1.6s">
+          <span lang="zh-CN"><b>75.33% → 89.68%</b></span>
+          <span lang="en"><b>75.33% → 89.68%</b></span>
+        </aside>
+      </div>
+
+      <div class="row">
+        <p lang="zh-CN">本科期间研究人如何搜索信息、如何协作，<span class="ink" style="--d:1.8s">以第一作者发表了两篇论文</span>。业余时间写一些自己会用的小工具，比如一张可以真钓鱼的桌面壁纸。</p>
+        <p lang="en">At PKU I studied how people search for information and work together, and <span class="ink" style="--d:1.8s">published two first-author papers</span>. In my spare time I build small tools I want to use myself, including a desktop wallpaper where you can actually fish.</p>
+        <aside class="note" style="--d:2.3s">
+          <span lang="zh-CN"><span lang="en" class="both">CSCW Companion ’25</span><br>《情报理论与实践》</span>
+          <span lang="en">CSCW Companion ’25<br><i>Information Studies: Theory &amp; Application</i></span>
+        </aside>
+      </div>
+
+      <div class="row">
+        <p class="intro-links">
+          <a href="mailto:liuzisheng3197@stu.pku.edu.cn"><span lang="zh-CN">写邮件</span><span lang="en">Email me</span></a>
+          <a href="https://github.com/Chielax-dev" target="_blank" rel="noopener">GitHub</a>
+          <a href="#projects"><span lang="zh-CN">看看项目</span><span lang="en">See projects</span></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== 教育 ===== -->
+    <section class="section page" id="education" aria-labelledby="h-education">
+      <header class="section-head">
+        <h2 id="h-education"><span lang="zh-CN">教育</span><span lang="en">Education</span></h2>
+      </header>
+      <div class="section-body">
+        <article class="entry">
+          <div class="entry-text">
+            <p class="when">2026.09 – 2028.07</p>
+            <h3><span lang="zh-CN">清华大学法学院</span><span lang="en">Tsinghua University, School of Law</span></h3>
+            <p><span lang="zh-CN">法律硕士，在读</span><span lang="en">Juris Master (J.M.), in progress</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-text">
+            <p class="when">2022.09 – 2026.07</p>
+            <h3><span lang="zh-CN">北京大学</span><span lang="en">Peking University</span></h3>
+            <p><span lang="zh-CN">信息管理与信息系统专业，管理学学士</span><span lang="en">B.M. in Information Management and Information Systems</span></p>
+          </div>
+          <aside class="note">
+            <span lang="zh-CN">北京市优秀毕业生</span>
+            <span lang="en">Beijing Outstanding Graduate</span>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 实习经历 ===== -->
+    <section class="section page" id="experience" aria-labelledby="h-experience">
+      <header class="section-head">
+        <h2 id="h-experience"><span lang="zh-CN">经历</span><span lang="en">Experience</span></h2>
+      </header>
+      <div class="section-body">
+        <article class="entry">
+          <div class="entry-text">
+            <p class="when">2026.04 – 2026.08</p>
+            <h3><span lang="zh-CN">快手</span><span lang="en">Kuaishou</span> <span class="role"><span lang="zh-CN">策略产品实习生</span><span lang="en">Strategy Product Intern</span></span></h3>
+            <ul lang="zh-CN">
+              <li>机审误伤率高达 40%，人审时效又慢。主导 AI 多模态审核方案从 0 到 1 上线，并搭建质量分评测体系，审核通过率由 75.33% 提升至 89.68%。</li>
+              <li>智能基建的创意分配是随机的，没有考虑账户类目相关性。参与设计基于类目相关性的召回方案：按账户高消耗类目加权分配创意，新增广告组汰换策略；广点通已卸载设备量提升，CTR 与 CVR 均正向提升。</li>
+            </ul>
+            <ul lang="en">
+              <li>Machine review was wrongly rejecting 40% of ads, and human review was slow. Led an AI multimodal review solution from 0 to 1 and built a quality-score evaluation framework; the approval rate rose from 75.33% to 89.68%.</li>
+              <li>Creative allocation in automated campaign building was random and ignored how well a creative fit the account’s category. Helped design a category-relevance recall strategy that weights creatives toward each account’s high-spend categories and adds an ad-group replacement policy. Uninstalled-device volume on Tencent Ads grew, and both CTR and CVR improved.</li>
+            </ul>
+            <p class="tags"><span lang="zh-CN">策略产品、多模态 AI、广告策略、数据分析</span><span lang="en">Strategy product, multimodal AI, ad strategy, data analysis</span></p>
+          </div>
+          <aside class="note">
+            <span lang="zh-CN">审核通过率<br><b>75.33% → 89.68%</b><br>CTR、CVR 双升</span>
+            <span lang="en">Approval rate<br><b>75.33% → 89.68%</b><br>CTR and CVR both up</span>
+          </aside>
+        </article>
+
+        <article class="entry">
+          <div class="entry-text">
+            <p class="when">2025.06 – 2025.09</p>
+            <h3><span lang="zh-CN">美团</span><span lang="en">Meituan</span> <span class="role"><span lang="zh-CN">数据产品经理实习生</span><span lang="en">Data Product Manager Intern</span></span></h3>
+            <ul lang="zh-CN">
+              <li>HRData 小助手是面向 HR 的内部 BI 工具，原有三个入口都靠 Text-to-SQL 查询，效率有限，准确率也不稳定。</li>
+              <li>把入口重构为离职分析、团队绩效、校招进展等常见业务场景，优化交互界面，并新增数据自动解读。</li>
+              <li>搭建指标看板，查询效率与用户留存显著提升，HR 使用门槛降低，决策支持能力增强。</li>
+            </ul>
+            <ul lang="en">
+              <li>HRData Assistant is an internal BI tool for HR. Its three entry points all relied on Text-to-SQL queries, which were slow to use and not always accurate.</li>
+              <li>Rebuilt the entry points around common scenarios such as attrition analysis, team performance and campus recruiting, redesigned the interface, and added automatic explanations of the data.</li>
+              <li>Built a metrics dashboard. Query efficiency and user retention rose markedly, and HR teams found it easier to get answers.</li>
+            </ul>
+            <p class="tags"><span lang="zh-CN">产品优化、BI 工具、数据分析、用户调研</span><span lang="en">Product optimization, BI tools, data analysis, user research</span></p>
+          </div>
+          <aside class="note">
+            <span lang="zh-CN">从“写 SQL”<br>到“按场景看数据”</span>
+            <span lang="en">From writing SQL<br>to browsing by scenario</span>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 研究 ===== -->
+    <section class="section page" id="research" aria-labelledby="h-research">
+      <header class="section-head">
+        <h2 id="h-research"><span lang="zh-CN">研究</span><span lang="en">Research</span></h2>
+      </header>
+      <div class="section-body">
+        <article class="entry pub">
+          <div class="entry-text">
+            <p class="when">2025</p>
+            <h3 class="pub-title" lang="zh-CN">对话式搜索中提示框架对用户搜索行为的影响研究</h3>
+            <h3 class="pub-title" lang="en">The Impact of Prompt Frameworks on User Search Behavior in Conversational Search</h3>
+            <p class="authors" lang="zh-CN"><strong>刘子声</strong>，全力，王雨格，等</p>
+            <p class="authors" lang="en"><strong>Zisheng Liu</strong>, Li Quan, Yuge Wang, et al.</p>
+            <p class="venue"><span lang="zh-CN">《情报理论与实践》，2025 年第 11 期</span><span lang="en"><i>Information Studies: Theory &amp; Application</i>, 2025, no. 11 (in Chinese)</span></p>
+            <p class="abstract"><span lang="zh-CN">比较不同的提示框架下，用户在对话式搜索中的搜索行为有何不同。</span><span lang="en">How different prompt frameworks change the way people search in conversational search systems.</span></p>
+            <p class="doi both" lang="en"><a href="https://doi.org/10.16353/j.cnki.1000-7490.2025.11.005" target="_blank" rel="noopener">doi:10.16353/j.cnki.1000-7490.2025.11.005</a></p>
+          </div>
+          <aside class="note">
+            <span lang="zh-CN">第一作者</span>
+            <span lang="en">First author</span>
+          </aside>
+        </article>
+
+        <article class="entry pub">
+          <div class="entry-text">
+            <p class="when">2025</p>
+            <h3 class="pub-title both" lang="en">“I feel recognized and developed a sense of belonging”: Sustaining Volunteer Participation in Ancient Text Collation</h3>
+            <p class="authors both" lang="en"><strong>Zisheng Liu</strong>, Wenqi Li, Haolei Liu, and Pengyi Zhang</p>
+            <p class="venue both" lang="en"><i>Companion Publication of the 2025 Conference on Computer-Supported Cooperative Work and Social Computing</i> (CSCW Companion ’25), ACM</p>
+            <p class="abstract"><span lang="zh-CN">古籍整理志愿者为什么能持续参与，以及他们在参与过程中的社会心理体验。</span><span lang="en">Why volunteers keep contributing to ancient-text collation, and what they experience socially and psychologically along the way.</span></p>
+            <p class="doi both" lang="en"><a href="https://doi.org/10.1145/3715070.3749254" target="_blank" rel="noopener">doi:10.1145/3715070.3749254</a></p>
+          </div>
+          <aside class="note">
+            <span lang="zh-CN">第一作者</span>
+            <span lang="en">First author</span>
+          </aside>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 项目 ===== -->
+    <section class="section page" id="projects" aria-labelledby="h-projects">
+      <header class="section-head">
+        <h2 id="h-projects"><span lang="zh-CN">项目</span><span lang="en">Projects</span></h2>
+      </header>
+      <div class="section-body">
+        <article class="entry project project-wide" data-repo="fengyue">
+          <figure class="shot shot-wide">
+            <a href="https://chielax-dev.github.io/fengyue/" target="_blank" rel="noopener">
+              <img src="assets/projects/fengyue.webp" width="1280" height="720" loading="lazy" alt="一竿风月：俯视的林间池塘，水中有锦鲤、荷叶，一位船夫在小船上垂钓 / Fengyue: a top-down forest pond with koi, lily pads and a fisherman in a small boat">
+            </a>
+          </figure>
+          <div class="entry-text">
+            <h3><span lang="zh-CN">一竿风月</span><span lang="en">Fengyue</span> <span class="role"><span lang="zh-CN">可以真钓鱼的动态桌面壁纸</span><span lang="en">An animated wallpaper you can actually fish in</span></span></h3>
+            <p lang="zh-CN">一片林间池塘：鼠标划过水面会泛起涟漪，点击水面，船夫就划船过去下竿；浮漂一沉，点一下提竿。池里有六种锦鲤，还有螃蟹、青蛙和蜻蜓。光线跟着电脑时钟从清晨走到夜晚，入夜后船灯和萤火虫会亮起来。</p>
+            <p lang="en">A forest pond on your desktop. Ripples follow the mouse; click the water and the fisherman rows over and casts. When the float dips, click to strike. Six kinds of koi share the pond with crabs, frogs and dragonflies, and the light follows your computer’s clock from dawn to night, when the boat lamp and fireflies come on.</p>
+            <p class="links">
+              <a href="https://chielax-dev.github.io/fengyue/" target="_blank" rel="noopener"><span lang="zh-CN">在浏览器里试玩</span><span lang="en">Try it in your browser</span></a>
+              <a href="https://github.com/Chielax-dev/fengyue" target="_blank" rel="noopener"><span lang="zh-CN">下载与源代码</span><span lang="en">Download and source</span></a>
+            </p>
+          </div>
+          <aside class="note">
+            <span lang="zh-CN">Windows、macOS、Linux 均可安装，也能导入 Wallpaper Engine 和 Lively</span>
+            <span lang="en">Installs on Windows, macOS and Linux, and also runs in Wallpaper Engine and Lively</span>
+          </aside>
+        </article>
+
+        <article class="entry project" data-repo="ai-law-radar">
+          <div class="entry-text">
+            <h3><span lang="zh-CN">AI 法规雷达</span><span lang="en">AI Law Radar</span> <span class="role"><span lang="zh-CN">每天自动更新的 AI 监管简报</span><span lang="en">A daily brief on AI regulation in China</span></span></h3>
+            <p lang="zh-CN">每天定时检索网信办、最高人民法院、中国政府网、工信部等官方来源，筛出与生成式人工智能、算法治理、内容标识和 AI 司法相关的新动态，去重、分类后生成一份可以搜索和筛选的监控简报，每条都附官方原文链接。</p>
+            <p lang="en">Every morning it searches official sources such as the Cyberspace Administration, the Supreme People’s Court, gov.cn and MIIT for new rules on generative AI, algorithm governance, content labeling and AI in the courts. It removes duplicates, sorts items by topic and publishes a searchable brief, with a link to the original text for every item.</p>
+            <p class="links">
+              <a href="https://chielax-dev.github.io/ai-law-radar/" target="_blank" rel="noopener"><span lang="zh-CN">打开简报</span><span lang="en">Open the brief</span></a>
+              <a href="https://github.com/Chielax-dev/ai-law-radar" target="_blank" rel="noopener"><span lang="zh-CN">源代码</span><span lang="en">Source</span></a>
+            </p>
+          </div>
+          <figure class="shot">
+            <a href="https://chielax-dev.github.io/ai-law-radar/" target="_blank" rel="noopener">
+              <img src="assets/projects/ai-law-radar.webp" width="960" height="600" loading="lazy" alt="AI 法规雷达网页截图 / Screenshot of the AI Law Radar page">
+            </a>
+            <figcaption class="note">
+              <span lang="zh-CN">Python 标准库加 GitHub Actions，每天早上 9 点多自动跑一次</span>
+              <span lang="en">Python standard library and GitHub Actions; runs every morning around 9:00 Beijing time</span>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="entry project" data-repo="mail-briefing-assistant">
+          <div class="entry-text">
+            <h3><span lang="zh-CN">邮件助手</span><span lang="en">Mail Assistant</span> <span class="role"><span lang="zh-CN">多个邮箱，一张桌面卡片</span><span lang="en">Several inboxes, one desktop card</span></span></h3>
+            <p lang="zh-CN">同时用学校邮箱、个人邮箱和求职邮箱，很容易漏看重要邮件。它把 Gmail、QQ 邮箱、清华邮箱等多个邮箱当天的邮件汇总到一张悬浮卡片里，按优先级分类，点开能读正文，也能一键跳转到原邮件。</p>
+            <p lang="en">With school, personal and job-search inboxes, important mail is easy to miss. This collects today’s mail from Gmail, QQ Mail, Tsinghua Mail and other IMAP inboxes into one floating card, sorts it by priority, and lets you read a message or jump straight to the original.</p>
+            <p class="links">
+              <a href="https://github.com/Chielax-dev/mail-briefing-assistant" target="_blank" rel="noopener"><span lang="zh-CN">安装说明与源代码</span><span lang="en">Install guide and source</span></a>
+            </p>
+          </div>
+          <figure class="shot">
+            <a href="https://github.com/Chielax-dev/mail-briefing-assistant" target="_blank" rel="noopener">
+              <img src="assets/projects/mail-assistant.webp" width="960" height="585" loading="lazy" alt="邮件助手界面示意图 / Mail Assistant interface mockup">
+            </a>
+            <figcaption class="note">
+              <span lang="zh-CN">支持 Windows 和 macOS。邮件只在本机读取和分类，不上传云端</span>
+              <span lang="en">Windows and macOS. Mail is read and sorted on your own computer, never uploaded</span>
+            </figcaption>
+          </figure>
+        </article>
+
+        <div class="more-repos" id="more-repos" hidden>
+          <h3><span lang="zh-CN">其他公开仓库</span><span lang="en">More public repositories</span></h3>
+          <ul id="more-repos-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 技能与荣誉 ===== -->
+    <section class="section page" id="skills" aria-labelledby="h-skills">
+      <header class="section-head">
+        <h2 id="h-skills"><span lang="zh-CN">技能</span><span lang="en">Skills</span></h2>
+      </header>
+      <div class="section-body">
+        <dl class="skills">
+          <div>
+            <dt><span lang="zh-CN">产品</span><span lang="en">Product</span></dt>
+            <dd><span lang="zh-CN">需求分析、策略设计、指标体系、原型设计；Figma、Axure、Sketch、墨刀</span><span lang="en">Requirements analysis, strategy design, metrics systems, prototyping; Figma, Axure, Sketch, Modao</span></dd>
+          </div>
+          <div>
+            <dt><span lang="zh-CN">数据与编程</span><span lang="en">Data and code</span></dt>
+            <dd><span lang="zh-CN">Python（Pandas）、SQL、Stata、Mathematica、C</span><span lang="en">Python (Pandas), SQL, Stata, Mathematica, C</span></dd>
+          </div>
+          <div>
+            <dt><span lang="zh-CN">语言</span><span lang="en">Languages</span></dt>
+            <dd><span lang="zh-CN">英语读写良好，听说可日常交流</span><span lang="en">English: good reading and writing, conversational speaking</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section page" id="honors" aria-labelledby="h-honors">
+      <header class="section-head">
+        <h2 id="h-honors"><span lang="zh-CN">荣誉</span><span lang="en">Honors</span></h2>
+      </header>
+      <div class="section-body">
+        <ul class="honors">
+          <li><span class="year">2026</span><span lang="zh-CN">北京市优秀毕业生</span><span lang="en">Beijing Outstanding Graduate</span></li>
+          <li><span class="year">2026</span><span lang="zh-CN">北京大学优秀毕业生</span><span lang="en">Peking University Outstanding Graduate</span></li>
+          <li><span class="year">2025</span><span lang="zh-CN">国家奖学金</span><span lang="en">National Scholarship</span></li>
+          <li><span class="year">2025</span><span lang="zh-CN">北京大学三好学生标兵</span><span lang="en">Peking University Model Student</span></li>
+          <li><span class="year">2025</span><span lang="zh-CN">北京大学优秀学生党支部书记</span><span lang="en">Peking University Outstanding Student Party Branch Secretary</span></li>
+          <li><span class="year">2024</span><span lang="zh-CN">优秀科研奖</span><span lang="en">Outstanding Research Award</span></li>
+          <li><span class="year">2023, 2024</span><span lang="zh-CN">北京大学三等奖学金</span><span lang="en">Peking University Third-Class Scholarship</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 联系 ===== -->
+    <section class="section page contact" id="contact" aria-labelledby="h-contact">
+      <header class="section-head">
+        <h2 id="h-contact"><span lang="zh-CN">联系</span><span lang="en">Contact</span></h2>
+      </header>
+      <div class="section-body">
+        <div class="entry">
+          <div class="entry-text">
+            <p class="lead"><span lang="zh-CN">邮件是联系我最快的方式。</span><span lang="en">Email is the fastest way to reach me.</span></p>
+            <p class="email-line">
+              <a class="email" href="mailto:liuzisheng3197@stu.pku.edu.cn">liuzisheng3197@stu.pku.edu.cn</a>
+              <button class="copy" type="button" data-copy="liuzisheng3197@stu.pku.edu.cn">
+                <span class="copy-idle"><span lang="zh-CN">复制地址</span><span lang="en">Copy</span></span>
+                <span class="copy-done" hidden><span lang="zh-CN">已复制</span><span lang="en">Copied</span></span>
+              </button>
+            </p>
+            <p class="contact-more">
+              <a href="https://github.com/Chielax-dev" target="_blank" rel="noopener">github.com/Chielax-dev</a><br>
+              <span lang="zh-CN">现居北京</span><span lang="en">Based in Beijing</span>
+            </p>
+          </div>
+          <aside class="note">
+            <span lang="zh-CN">也欢迎聊法律科技、AI 产品，或者信息行为研究</span>
+            <span lang="en">Always happy to talk about legal tech, AI products or information behavior research</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer page">
+    <p>© 2026 <span lang="zh-CN">刘子声</span><span lang="en">Zisheng Liu</span></p>
+    <p><a href="https://github.com/Chielax-dev/personal-portfolio" target="_blank" rel="noopener"><span lang="zh-CN">本页源代码</span><span lang="en">Source of this page</span></a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
