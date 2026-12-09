@@ -12,6 +12,7 @@
 | `style.css` | 版式与配色，含深色模式、手机适配、打印样式 |
 | `script.js` | 中英/深浅切换、首屏划线动效、复制邮箱、从 GitHub 补充新仓库 |
 | `assets/projects/` | 项目截图 |
+| `assets/logos/` | 学校校徽与公司标志 |
 | `assets/fonts/` | 裁剪过的网页字体（思源宋体、霞鹜文楷） |
 | `tools/subset_fonts.py` | 重新裁剪字体的脚本 |
 

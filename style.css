@@ -373,6 +373,36 @@ a:hover { text-decoration-color: var(--cinnabar); }
   font-size: 1.0625rem;
   margin-left: .5em;
 }
+/* 机构标志：校徽用圆形，公司用圆角方形 */
+.org {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.org-text { min-width: 0; }
+.org-text h3 { margin-bottom: 0; }
+.org-logo {
+  flex: none;
+  width: 3rem;
+  height: 3rem;
+  object-fit: contain;
+  background: #fff;
+}
+.org-logo.seal {
+  border-radius: 50%;
+  padding: 1px;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+.org-logo.tile {
+  border-radius: .625rem;
+  padding: .55rem;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+.org-logo.tile-own {
+  border-radius: .625rem;
+  background: transparent;
+}
+
 .entry ul { margin-top: .5rem; }
 .entry li {
   position: relative;
@@ -597,6 +627,9 @@ a:hover { text-decoration-color: var(--cinnabar); }
   .section { padding-top: 2.75rem; padding-bottom: 2.75rem; }
   .section-body { gap: 2.25rem; }
   .entry h3 .role { display: block; margin-left: 0; }
+  .org { gap: .85rem; align-items: flex-start; }
+  .org-logo { width: 2.5rem; height: 2.5rem; margin-top: .35rem; }
+  .org-logo.tile { padding: .45rem; }
 
   .skills > div,
   .honors li { grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem; }
