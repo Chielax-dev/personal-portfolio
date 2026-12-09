@@ -138,6 +138,10 @@
       Array.prototype.forEach.call(box.querySelectorAll('[data-count]'), function (el) {
         el.textContent = fmt(el.getAttribute('data-count') === 'pv' ? p : u);
       });
+      Array.prototype.forEach.call(box.querySelectorAll('[data-plural]'), function (el) {
+        var n = el.getAttribute('data-plural') === 'pv' ? p : u;
+        el.textContent = el.getAttribute(n === 1 ? 'data-one' : 'data-many');
+      });
       box.hidden = false;
       return true;
     }
