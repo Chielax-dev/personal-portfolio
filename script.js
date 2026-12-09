@@ -2,7 +2,8 @@
    1. 中英文切换、深浅色切换（选择保存在 localStorage）
    2. 首屏红笔划线动效
    3. 复制邮箱
-   4. 从 GitHub 读取公开仓库，自动补充页面上还没写到的项目 */
+   4. 页脚的访问次数与访客人数（Vercount）
+   5. 从 GitHub 读取公开仓库，自动补充页面上还没写到的项目 */
 (function () {
   'use strict';
 
@@ -118,6 +119,34 @@
     try { document.execCommand('copy'); } catch (e) {}
     document.body.removeChild(area);
   }
+
+  /* ---------- 访问统计（Vercount） ---------- */
+  (function () {
+    var box = document.getElementById('visits');
+    var pv = document.getElementById('vercount_value_site_pv');
+    var uv = document.getElementById('vercount_value_site_uv');
+    if (!box || !pv || !uv || !window.MutationObserver) return;
+
+    function toNumber(el) {
+      var n = parseInt(String(el.textContent || '').replace(/[^0-9]/g, ''), 10);
+      return isNaN(n) ? null : n;
+    }
+    function render() {
+      var p = toNumber(pv), u = toNumber(uv);
+      if (p === null || u === null || p === 0) return false;
+      var fmt = function (n) { return n.toLocaleString('en-US'); };
+      Array.prototype.forEach.call(box.querySelectorAll('[data-count]'), function (el) {
+        el.textContent = fmt(el.getAttribute('data-count') === 'pv' ? p : u);
+      });
+      box.hidden = false;
+      return true;
+    }
+    var watcher = new MutationObserver(function () { if (render()) watcher.disconnect(); });
+    watcher.observe(pv, { childList: true, characterData: true, subtree: true });
+    watcher.observe(uv, { childList: true, characterData: true, subtree: true });
+    // 统计服务 10 秒内没有返回就放弃，这一行继续保持隐藏
+    setTimeout(function () { watcher.disconnect(); }, 10000);
+  })();
 
   /* ---------- GitHub：补充新的公开仓库 ---------- */
   var CACHE_KEY = 'portfolio-github-repos';

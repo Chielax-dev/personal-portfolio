@@ -547,6 +547,12 @@ a:hover { text-decoration-color: var(--cinnabar); }
   font-size: .875rem;
   color: var(--graphite);
 }
+.visits .count {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.count-source { display: none; }
+
 .footer::before {
   content: "";
   position: absolute;

@@ -383,9 +383,16 @@
 
   <footer class="footer page">
     <p>© 2026 <span lang="zh-CN">刘子声</span><span lang="en">Zisheng Liu</span></p>
+    <!-- 访问统计：数字由 Vercount 填入下方隐藏的 span，script.js 再排成句子；读取失败时整行保持隐藏 -->
+    <p class="visits" id="visits" hidden>
+      <span lang="zh-CN">本站累计访问 <span class="count" data-count="pv"></span> 次，来自 <span class="count" data-count="uv"></span> 位访客</span>
+      <span lang="en"><span class="count" data-count="pv"></span> views from <span class="count" data-count="uv"></span> visitors</span>
+      <span class="count-source" aria-hidden="true"><span id="vercount_value_site_pv"></span><span id="vercount_value_site_uv"></span></span>
+    </p>
     <p><a href="https://github.com/Chielax-dev/personal-portfolio" target="_blank" rel="noopener"><span lang="zh-CN">本页源代码</span><span lang="en">Source of this page</span></a></p>
   </footer>
 
   <script src="script.js"></script>
+  <script defer src="https://events.vercount.one/js"></script>
 </body>
 </html>
